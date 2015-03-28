@@ -6,7 +6,7 @@ If this is your first time hearing about ThingSoC, we recommend starting with th
 
 ## Quick navigation
 
-| About ThingSoC             | Project & Community              | Setup Guide          | Technical Documentation                  |
+| About ThingSoC             | ThingSoC Community              | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/ic_action_help.png]] | [[/images/ic_action_group.png]] | [[/images/ic_action_search.png]] | [[/images/ic_action_share.png]] |
 | [[About ThingSoC|ThingSoC-overview]] | [[Project & Community|ThingSoC-project-and-community]]       | [[Setup Guide|Setting-up-ThingSoC]] | [[Technical Documentation|ThingSoC-technical-documentation]]|
