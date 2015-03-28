@@ -10,7 +10,7 @@ ThingSoC defines a "Smart Hardware Socket" that simplifies hardware integration 
 ThingSoC has been technically designed to:
 
 * Give you the best "out-of-box" experience with Internet of Things hardware platforms.
-* Support and expand existing Integrated Development Environments like Eclipse, Arduino, mBed, and others.
+* Support and expand existing Integrated Development Environments (IDE) like Eclipse, Arduino, mBed, and others.
 * Better support existing hardware platforms like Arduino, Spark.IO, Edison, Raspberry Pi, Beaglebone, and more.
 * Fit seamlessly into existing user workflows, adding new capabilities.
 * Integrate testing and monitoring of applications.
