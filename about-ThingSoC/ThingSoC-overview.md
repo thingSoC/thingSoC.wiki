@@ -3,7 +3,7 @@ ThingSoC defines a "Smart Hardware Socket" that simplifies hardware integration 
 
 * Supports Common Hardware Interfaces, like I2C/I3C, USB2/3, SPI, UART, Ethernet, Modbus, Cell Modem, Packet Radio, Wi-Fi, etc.
 * Automatic Discovery and Configuration mechanism using simple I2C EEPROM/FLASH memory.
-* Robust Hardware mounting system suitable for mobile/moving applications with high vibration.
+* Robust physical mounting system suitable for mobile/moving applications with high vibration.
 * JTAG/SPI/I2C/USB In-System Programming specification for simple firmware updates
 * Integrated diagnostics, testing, and monitoring specification for proof-of-correct operation and maintainance.
 
