@@ -2,8 +2,8 @@
 
 The technical documentation describes the ThingSoc architecture :
 
-![architecture](technical-architecture)
+![architecture]([images/technical-architecture.png])
 
 ## 1A. Goals
 
-[technical-architecture]: [images/technical-architecture.png]
+
