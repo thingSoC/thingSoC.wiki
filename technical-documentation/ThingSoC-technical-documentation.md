@@ -2,7 +2,7 @@
 
 The technical documentation describes the ThingSoc architecture :
 
-[[/images/technical-overview.png]]
+![architecture] [[/images/technical-overview.png]]
 
 
 ## 1A. Goals
