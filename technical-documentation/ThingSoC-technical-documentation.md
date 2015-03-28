@@ -6,4 +6,4 @@ The technical documentation describes the ThingSoc architecture :
 
 ## 1A. Goals
 
-[technical-architecture]: images/technical-architecture.png
+[technical-architecture]: technical-documentation/images/technical-architecture.png
