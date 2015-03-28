@@ -2,10 +2,10 @@
 
 The technical documentation describes the ThingSoc architecture :
 
-![arch](technical-architecture)
+[https://github.com/thingSoC/thingSoC.wiki.git/technical-documentation/images/technical-architecture.png]
+
+[[technical-documentation/images/technical-architecture.png]]
 
 ## 1A. Goals
-
-[technical-architecture]: https://raw.githubusercontent.com/wiki/thingSoC/thingSoC/technical-documentation/images/technical-architecture.png
 
 
