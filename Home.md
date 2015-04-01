@@ -2,7 +2,7 @@ Welcome to **thingSoC** -
 Open Source Sockets that enable easy hardware integration for building the Internet of Things; powered by [PatternAgents][patternagents], [RSVP-SIS][RSVP-SIS] and [Moxon Design][moxondesign].
 
 [![Image](http://thingsoc.github.io/img/projects/thingSoC/thingSoC_thumb.png?raw=true)  
-*thingSoC*](Home.md)
+*thingSoC*](http://thingsoc.github.io)
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the thingSoC project. 
 If this is your first time hearing about thingSoC, we recommend starting with the [thingSoC website][website].
