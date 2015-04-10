@@ -19,6 +19,8 @@ thingSoC has been technically designed to:
 
 For documentation geared towards product information, please see the [thingSoC website](http://thingsoc.com).
 
+[thingSoC Frequently Asked Questions (FAQ)](http://thingsoc.github.io/support/faq.html).
+
 This wiki is the main source of documentation for **developers** working with (or contributing to) the thingSoC project. Sections include:
 * [[About thingSoC|thingSoC-overview]] (this section) - introducing thingSoC, why we built it and what it does
 * [[Project and Community|thingSoC-project-and-community]] - the open-source project, our community and how to contribute

@@ -2,4 +2,4 @@
 
 Setting up ThingSoc :
 
-(Coming in Mid-April 2015)
+
